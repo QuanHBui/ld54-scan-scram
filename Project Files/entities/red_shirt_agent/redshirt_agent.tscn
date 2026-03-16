@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bp3lnoalilybl"]
+
+[ext_resource type="Script" uid="uid://c06uv7p5gp6rx" path="res://entities/red_shirt_agent/redshirt_agent.gd" id="1_rclil"]
+[ext_resource type="Texture2D" uid="uid://4if7jkvmfet3" path="res://art/tileset.png" id="2_t2nih"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5pwxa"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yxx46"]
+
+[node name="RedshirtAgent" type="CharacterBody2D" unique_id=772437259]
+script = ExtResource("1_rclil")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=568273012]
+texture = ExtResource("2_t2nih")
+region_enabled = true
+region_rect = Rect2(531, 21, 9, 11)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1268836422]
+shape = SubResource("CapsuleShape2D_5pwxa")
+
+[node name="PlayerInteractionZone" type="Area2D" parent="." unique_id=752199531]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerInteractionZone" unique_id=1137810239]
+shape = SubResource("CapsuleShape2D_yxx46")
+
+[node name="NavigationLink2D" type="NavigationLink2D" parent="." unique_id=170841990]

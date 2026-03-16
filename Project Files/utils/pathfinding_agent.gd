@@ -42,6 +42,7 @@ func _ready() -> void:
 	_setup_navigation()
 
 func _physics_process(delta: float) -> void:
+	print("Physics tick")
 	if not _is_moving or _nav == null or _world_path.is_empty():
 		return
 	if _path_index >= _world_path.size():

@@ -1,0 +1,274 @@
+[gd_scene format=3 uid="uid://bytjommhywxw"]
+
+[ext_resource type="Script" uid="uid://d14uvo24yvjh6" path="res://ui/terrain_controls.gd" id="1_rkygt"]
+
+[node name="TerrainControls" type="CanvasLayer" unique_id=1262827571]
+script = ExtResource("1_rkygt")
+map_path = NodePath("../Map")
+trees_path = NodePath("../Map/objects/Trees")
+boulders_path = NodePath("../Map/objects/Boulders")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1462844846]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 296.0
+offset_bottom = 400.0
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=1381770456]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel/Margin" unique_id=1293894767]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Panel/Margin/VBox" unique_id=692249191]
+layout_mode = 2
+text = "Terrain Controls"
+horizontal_alignment = 1
+
+[node name="HeightFreqGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=292931854]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightFreqGroup" unique_id=981550292]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightFreqGroup/Header" unique_id=838298887]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Base Frequency"
+
+[node name="HeightFreqValue" type="Label" parent="Panel/Margin/VBox/HeightFreqGroup/Header" unique_id=420220747]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0.034"
+horizontal_alignment = 2
+
+[node name="HeightFreqSlider" type="HSlider" parent="Panel/Margin/VBox/HeightFreqGroup" unique_id=1623712684]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.005
+max_value = 0.1
+step = 0.001
+value = 0.034
+
+[node name="HeightOctavesGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=37357097]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightOctavesGroup" unique_id=913390271]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightOctavesGroup/Header" unique_id=716005749]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Octaves"
+
+[node name="HeightOctavesValue" type="Label" parent="Panel/Margin/VBox/HeightOctavesGroup/Header" unique_id=1067209318]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "2"
+horizontal_alignment = 2
+
+[node name="HeightOctavesSlider" type="HSlider" parent="Panel/Margin/VBox/HeightOctavesGroup" unique_id=553498306]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 12.0
+value = 2.0
+
+[node name="HeightGainGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=568234982]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightGainGroup" unique_id=1384811664]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightGainGroup/Header" unique_id=295583159]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Gain"
+
+[node name="HeightGainValue" type="Label" parent="Panel/Margin/VBox/HeightGainGroup/Header" unique_id=986730230]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0.27"
+horizontal_alignment = 2
+
+[node name="HeightGainSlider" type="HSlider" parent="Panel/Margin/VBox/HeightGainGroup" unique_id=696908462]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.05
+max_value = 1.0
+step = 0.01
+value = 0.27
+
+[node name="HeightLacunGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=1462609773]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightLacunGroup" unique_id=1902721324]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightLacunGroup/Header" unique_id=1412152369]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Lacunarity"
+
+[node name="HeightLacunValue" type="Label" parent="Panel/Margin/VBox/HeightLacunGroup/Header" unique_id=1348406977]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "2.90"
+horizontal_alignment = 2
+
+[node name="HeightLacunSlider" type="HSlider" parent="Panel/Margin/VBox/HeightLacunGroup" unique_id=1444774369]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 1.0
+max_value = 5.0
+step = 0.05
+value = 2.9
+
+[node name="DetailFreqGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=1651118935]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/DetailFreqGroup" unique_id=694442924]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/DetailFreqGroup/Header" unique_id=1318653527]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Detail Frequency"
+
+[node name="DetailFreqValue" type="Label" parent="Panel/Margin/VBox/DetailFreqGroup/Header" unique_id=370137094]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "1.85"
+horizontal_alignment = 2
+
+[node name="DetailFreqSlider" type="HSlider" parent="Panel/Margin/VBox/DetailFreqGroup" unique_id=1330761844]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.5
+max_value = 8.0
+step = 0.05
+value = 1.85
+
+[node name="DetailWeightGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=451022584]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/DetailWeightGroup" unique_id=1052231910]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/DetailWeightGroup/Header" unique_id=745545140]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Detail Weight"
+
+[node name="DetailWeightValue" type="Label" parent="Panel/Margin/VBox/DetailWeightGroup/Header" unique_id=809459281]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0.71"
+horizontal_alignment = 2
+
+[node name="DetailWeightSlider" type="HSlider" parent="Panel/Margin/VBox/DetailWeightGroup" unique_id=210197524]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1.0
+step = 0.01
+value = 0.71
+
+[node name="HeightMinGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=1784829166]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightMinGroup" unique_id=799634735]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightMinGroup/Header" unique_id=2017589658]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Min Elevation"
+
+[node name="HeightMinValue" type="Label" parent="Panel/Margin/VBox/HeightMinGroup/Header" unique_id=1073569044]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0.00"
+horizontal_alignment = 2
+
+[node name="HeightMinSlider" type="HSlider" parent="Panel/Margin/VBox/HeightMinGroup" unique_id=1085857599]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1.49
+step = 0.01
+
+[node name="HeightMaxGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=759545888]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightMaxGroup" unique_id=1926452568]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightMaxGroup/Header" unique_id=755548453]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Max Elevation"
+
+[node name="HeightMaxValue" type="Label" parent="Panel/Margin/VBox/HeightMaxGroup/Header" unique_id=1096185112]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0.99"
+horizontal_alignment = 2
+
+[node name="HeightMaxSlider" type="HSlider" parent="Panel/Margin/VBox/HeightMaxGroup" unique_id=1879844500]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 1.5
+step = 0.01
+value = 0.99
+
+[node name="HeightShapeGroup" type="VBoxContainer" parent="Panel/Margin/VBox" unique_id=2071792114]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/VBox/HeightShapeGroup" unique_id=1663055743]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Panel/Margin/VBox/HeightShapeGroup/Header" unique_id=1912756315]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Shape Exponent"
+
+[node name="HeightShapeValue" type="Label" parent="Panel/Margin/VBox/HeightShapeGroup/Header" unique_id=595082279]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "1.75"
+horizontal_alignment = 2
+
+[node name="HeightShapeSlider" type="HSlider" parent="Panel/Margin/VBox/HeightShapeGroup" unique_id=2109365419]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.25
+max_value = 4.0
+step = 0.05
+value = 1.75

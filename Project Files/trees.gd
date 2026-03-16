@@ -340,6 +340,7 @@ func _ready() -> void:
 	_setup_leaf_material()
 	_outline_factory = TreeOutlineFactoryScript.new()
 	_regenerate_forest()
+	print("TreeGen done")
 
 func _unhandled_input(e: InputEvent) -> void:
 	if e is InputEventKey and e.pressed and not e.echo:

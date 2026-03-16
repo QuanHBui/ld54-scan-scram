@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=50 format=3 uid="uid://b5h3lf2rqpg5u"]
+[gd_resource type="TileSet" format=3 uid="uid://b5h3lf2rqpg5u"]
 
 [ext_resource type="Texture2D" uid="uid://4if7jkvmfet3" path="res://art/tileset.png" id="1_ps7ec"]
 

@@ -104,6 +104,8 @@ func _ready() -> void:
 	_outline_factory = TreeOutlineFactoryScript.new()
 	_place_boulders()
 
+	print("BounderGen done.")
+
 func _configure_outline_factory() -> void:
 	if _outline_factory == null:
 		_outline_factory = TreeOutlineFactoryScript.new()
